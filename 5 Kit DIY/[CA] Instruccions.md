@@ -66,4 +66,4 @@ Més vídeos on s'expliquen altres maneres de soldar un component
    
 ### Pas final
 1. Introdueix la pila CR2032 al portapiles (important: el terminal positiu del portapiles ha d'estar alineat amb el costat positiu (+) de la pila).
-2. Prem el polsador per comprovar que la llanterna funciona.
+2. Prem el polsador per a comprovar que la llanterna funciona.
