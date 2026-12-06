@@ -44,7 +44,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component SMD com el por
 - ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
 
 ### Soldadura del polsador
-Segueix el següent passos
+Segueix el següent passos ([vídeo tutorial](https://youtu.be/goNYxduaUkM)):  
 1. Col·loca el polsador a la placa PCB  
 2. Solda cadascuna de les quatre potes seguint la regle del 3-3-3
 
@@ -53,7 +53,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
 
 ### Soldadura dels LED
-Segueix el següent passos  
+Segueix el següent passos ([vídeo tutorial]):  
 1. Col·loca cada LED a la placa PCB (recorda: la pota més llarga és el terminal positiu!)
 2. Solda cadascun dels terminals  
 
