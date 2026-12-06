@@ -32,16 +32,16 @@ Abans de començar, col·loca els components a la placa PCB, excepte el portapil
 
 ### Soldadura del portapiles
 Segueix el següent passos ([vídeo tutorial](https://youtu.be/IftjFMNrfuQ)):
-- Fon estany en els dos pads (rectangles platejats) de la placa on va el portapiles seguint la regle del 3-3-3 (apartat anterior)
-- Identifica el positiu del portapiles i col·loca'l en el pad on hi ha un "+"
-- Escalfa una de les potes del portapiles per tal de fusionar la pota amb el pad estanyat
-- Solda la segona pota del portapiles
-- Comprova que el portapiles hagi quedat ben fixat a la placa
+1. Fon estany en els dos pads (rectangles platejats) de la placa on va el portapiles seguint la regle del 3-3-3 (apartat anterior)
+2. Identifica el positiu del portapiles i col·loca'l en el pad on hi ha un "+"
+3. Escalfa una de les potes del portapiles per tal de fusionar la pota amb el pad estanyat
+4. Solda la segona pota del portapiles
+5. Comprova que el portapiles hagi quedat ben fixat a la placa
 
 Més vídeos on expliquen altres maneres de soldar un component SMD com el portapiles  
-[1. "Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
-[2. "How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
-[3. "Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
+- ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
+- ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
+- ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
 
 ### Soldadura del polsador
 - Col·loca el polsador a la placa PCB  
