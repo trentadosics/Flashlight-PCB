@@ -53,6 +53,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
 
 ### Soldadura dels LED
+Segueix el següent passos  
 1. Col·loca cada LED a la placa PCB (recorda: la pota més llarga és el terminal positiu!)
 2. Solda cadascun dels terminals  
 
