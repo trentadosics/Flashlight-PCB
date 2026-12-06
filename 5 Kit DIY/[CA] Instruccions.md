@@ -31,7 +31,7 @@ Abans de començar, col·loca els components a la placa PCB, excepte el portapil
 ## Pas a pas
 
 ### Soldadura del portapiles
-Segueix el següent passos ([vídeo tutorial](https://youtu.be/IftjFMNrfuQ)):
+Segueix el següent passos ([vídeo tutorial](https://youtu.be/tIPUYEaVPGs)):
 1. Fon estany en els dos pads (rectangles platejats) de la placa on va el portapiles seguint la regle del 3-3-3 (apartat anterior)
 2. Identifica el positiu del portapiles i col·loca'l en el pad on hi ha un "+"
 3. Escalfa una de les potes del portapiles per tal de fusionar la pota amb el pad estanyat
