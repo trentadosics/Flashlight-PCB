@@ -43,6 +43,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component SMD com el por
 - ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
 - ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
 
+
 ### Soldadura del polsador
 Segueix el següent passos ([vídeo tutorial](https://youtu.be/goNYxduaUkM)):  
 1. Col·loca el polsador a la placa PCB  
@@ -51,6 +52,7 @@ Segueix el següent passos ([vídeo tutorial](https://youtu.be/goNYxduaUkM)):
 Més vídeos on s'expliquen altres maneres de soldar un component  
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
+
 
 ### Soldadura dels LED
 Segueix el següent passos ([vídeo tutorial](https://youtu.be/DKpXOq03ncQ)):  
@@ -61,10 +63,12 @@ Més vídeos on s'expliquen altres maneres de soldar un component
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
 
+
 ### Tallar el material sobrant
 [vídeo tutorial]()  
 1. Talla amb unes alicates les potes del polsador i dels LEDs tal que la part del darrera de la placa quedi plana i no rasqui
    
+
 ### Pas final
 [vídeo tutorial]()  
 1. Introdueix la pila CR2032 al portapiles (Important! El terminal positiu del portapiles ha d'estar tocant costat positiu (+) de la pila).
