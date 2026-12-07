@@ -41,7 +41,7 @@ Segueix el següent passos ([vídeo tutorial](https://youtu.be/tIPUYEaVPGs)):
 2. Identifica el positiu del portapiles i col·loca'l en el pad on hi ha un "+"
 3. Escalfa una de les potes del portapiles per tal de fusionar la pota amb el pad estanyat
 4. Solda la segona pota del portapiles
-5. Comprova que el portapiles hagi quedat ben fixat a la placa
+5. Comprova que el portapiles hagi quedat ben fixat a la placa  
 
 Més vídeos on s'expliquen altres maneres de soldar un component SMD com el portapiles  
 - ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
@@ -52,7 +52,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component SMD com el por
 ### Soldadura del polsador
 Segueix els següents passos ([vídeo tutorial](https://youtu.be/goNYxduaUkM)):  
 1. Col·loca el polsador a la placa PCB  
-2. Solda cadascuna de les quatre potes seguint la regle del 3-3-3
+2. Solda cadascuna de les quatre potes seguint la regle del 3-3-3  
 
 Més vídeos on s'expliquen altres maneres de soldar un component PTH o THT  
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
@@ -62,7 +62,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component PTH o THT
 ### Soldadura dels LED
 Segueix els següents passos ([vídeo tutorial](https://youtu.be/DKpXOq03ncQ)):  
 1. Col·loca cada LED a la placa PCB (recorda: la pota més llarga és el terminal positiu!)
-2. Solda cadascun dels terminals  
+2. Solda cadascun dels terminals seguint la regle del 3-3-3  
 
 Més vídeos on s'expliquen altres maneres de soldar un component PTH o THT 
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
