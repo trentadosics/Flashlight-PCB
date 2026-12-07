@@ -53,20 +53,20 @@ Before starting, place the component on the PCB, except for the battery holder
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
   
 ### Soldering the LEDS    
-Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=DKpXOq03ncQ)): 
+&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=DKpXOq03ncQ)): 
 1. Place each LED on the PCB (remember: the long leg is the positive terminal!)  
 2. Solder each terminal  
 
-More videos explaining other ways to solder a PTH or THT component  
+&nbsp;&nbsp; More videos explaining other ways to solder a PTH or THT component  
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3)  
 
 ### Trimming Excess Material
-Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=g3duIofajqU)): 
+&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=g3duIofajqU)): 
 1. Use pliers to trim the leads of the push button and LEDs so the back of the board is flat and does not scratch
 
 ### Final step  
-Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=PfAg98puL7M)): 
-- Insert the CR2032 battery into the battery holder (important: the positive terminal of the battery holder must be aligned with the positive side (+) of the battery)  
-- Press the push button to test the flashlight  
+&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=PfAg98puL7M)): 
+1. Insert the CR2032 battery into the battery holder (important: the positive terminal of the battery holder must be aligned with the positive side (+) of the battery)  
+2. Press the push button to test the flashlight  
 
