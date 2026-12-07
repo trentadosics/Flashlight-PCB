@@ -34,9 +34,9 @@ Before starting, place the component on the PCB, except for the battery holder
 ## Step by step  
 ### Soldering the battery holder   
 &nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=tIPUYEaVPGs&feature=youtu.be)):  
-&nbsp; 1. Solder one pad of the battery holder  
-&nbsp; 2. Reheat the soldered pad and position the battery holder correctly   
-&nbsp; 3. Solder the second terminal of the battery holder  
+1. Solder one pad of the battery holder  
+2. Reheat the soldered pad and position the battery holder correctly   
+3. Solder the second terminal of the battery holder  
 
 &nbsp;&nbsp; More videos explaining other ways to solder an SMD component like the battery holder  
 &nbsp; - ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
