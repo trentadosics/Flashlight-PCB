@@ -54,7 +54,7 @@ Segueix els següents passos ([vídeo tutorial](https://youtu.be/goNYxduaUkM)):
 1. Col·loca el polsador a la placa PCB  
 2. Solda cadascuna de les quatre potes seguint la regle del 3-3-3 
 
-Més vídeos on s'expliquen com soldar un component PTH o THT  
+Més vídeos on expliquen com soldar un component PTH o THT  
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
 <br/>
@@ -64,7 +64,7 @@ Segueix els següents passos ([vídeo tutorial](https://youtu.be/DKpXOq03ncQ)):
 1. Col·loca cada LED a la placa PCB (recorda: la pota més llarga és el terminal positiu!)
 2. Solda cadascun dels terminals seguint la regle del 3-3-3  
 
-Més vídeos on s'expliquen com soldar un component PTH o THT 
+Més vídeos on expliquen com soldar un component PTH o THT 
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
 <br/>
