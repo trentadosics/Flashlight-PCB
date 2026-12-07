@@ -44,9 +44,9 @@ Sigue los siguientes pasos ([vídeo tutorial](https://youtu.be/tIPUYEaVPGs)):
 5. Comprueba que el portapilas haya quedado bien fijado a la placa
 
 Más vídeos donde se explican otras formas de soldar un componente SMD como el portapilas  
-["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
-["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
-["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)
+- ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
+- ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
+- ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)
 <br/>
 
 ### Soldadura del pulsador
