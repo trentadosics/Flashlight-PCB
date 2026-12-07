@@ -39,9 +39,9 @@ Before starting, place the component on the PCB, except for the battery holder
 3. Solder the second terminal of the battery holder  
 
 &nbsp;&nbsp; More videos explaining other ways to solder an SMD component like the battery holder  
-&nbsp; - ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
-&nbsp; - ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
-&nbsp; - ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
+- ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
+- ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
+- ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
   
 ### Soldering the push button    
 Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=goNYxduaUkM&feature=youtu.be)): 
