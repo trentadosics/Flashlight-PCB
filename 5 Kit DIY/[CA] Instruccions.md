@@ -24,9 +24,9 @@
 <br/>
 
 ## Com soldar
-[Regle 3-3-3: tres passos d'aproximadament tres segons cadascun](https://www.reddit.com/r/coolguides/comments/18oa5ho/a_cool_guide_on_how_to_solder/)  (https://es.pinterest.com/pin/68745972059/)
+[Regle 3-3-3: tres passos d'aproximadament tres segons cadascun](https://www.reddit.com/r/coolguides/comments/18oa5ho/a_cool_guide_on_how_to_solder/)  
 
-Abans de començar, col·loca els components a la placa PCB, excepte el portapiles.
+Abans de començar, col·loca els components a la placa PCB excepte el portapiles.
 
 1. Escalfa la zona on vols fer la soldadura
 2. Acosta el fil d'estany a la zona escalfada perquè es fongui entre la placa PCB i la pota del component. L'estany crearà la connexió elèctrica i mecànica entre tots dos
