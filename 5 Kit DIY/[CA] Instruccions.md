@@ -43,7 +43,7 @@ Segueix el següent passos ([vídeo tutorial](https://youtu.be/tIPUYEaVPGs)):
 4. Solda la segona pota del portapiles
 5. Comprova que el portapiles hagi quedat ben fixat a la placa  
 
-Més vídeos on s'expliquen altres maneres de soldar un component SMD com el portapiles  
+Més vídeos on expliquen altres maneres de soldar un component SMD com el portapiles  
 - ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
 - ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
 - ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
