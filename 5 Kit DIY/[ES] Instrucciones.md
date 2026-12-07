@@ -72,8 +72,9 @@ Más vídeos donde se explica como soldar un componente PTH o THT
 ### Cortar el material sobrante
 Sigue los siguientes pasos ([vídeo tutorial](https://www.youtube.com/watch?v=g3duIofajqU)):
 1. Corta con unas alicates las patas del pulsador y de los LED de modo que la parte de atrás de la placa quede plana y no rasque
+<br/>
 
 ### Colocar la pila
-Sigue los siguientes pasos ([vídeo tutorial](https://youtu.be/qz5odaDBPOA)):
+Sigue los siguientes pasos ([vídeo tutorial](https://www.youtube.com/watch?v=PfAg98puL7M)):
 1. Introduce la pila CR2032 en el portapilas (¡IMPORTANTE! El terminal positivo del portapilas tiene que estar tocando el lado positivo (+) de la pila)
 2. Pulsa el pulsador para comprobar que la linterna funciona
