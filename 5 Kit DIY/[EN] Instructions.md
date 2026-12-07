@@ -33,45 +33,47 @@ Before starting, place the component on the PCB, except for the battery holder
 
 ## Step by step  
 ### Soldering the battery holder   
-&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=tIPUYEaVPGs&feature=youtu.be)):  
+Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=tIPUYEaVPGs&feature=youtu.be)):  
 1. Melt solder onto the two pads (silver rectangles) on the board where the battery holder goes, following the 3-3-3 rule (previous section)  
 2. Identify the positive side of the battery holder and place it on the pad marked with a "+"   
 3. Heat one of the leads of the battery holder to fuse the lead with the tinned pad
 4. Solder the second lead of the battery holder
 5. Check that the battery holder is firmly attached to the board  
 
-&nbsp;&nbsp; More videos explaining other ways to solder an SMD component like the battery holder  
+More videos explaining other ways to solder an SMD component like the battery holder  
 - ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
 - ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
 - ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)
 <br/>
   
 ### Soldering the push button    
-&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=goNYxduaUkM&feature=youtu.be)): 
+Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=goNYxduaUkM&feature=youtu.be)): 
 1. Place the push button on the PCB  
 2. Solder each terminal following the 3-3-3 rule
 3. Check that the battery holder is firmly attached to the board  
 
-&nbsp;&nbsp; More videos explaining other ways to solder a PTH or THT component  
+More videos explaining other ways to solder a PTH or THT component  
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3)
 <br/>
   
 ### Soldering the LEDS    
-&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=DKpXOq03ncQ)): 
+Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=DKpXOq03ncQ)): 
 1. Place each LED on the PCB (REMEMBER!! The long leg is the positive terminal)  
 2. Solder each terminal following the 3-3-3 rule    
 
-&nbsp;&nbsp; More videos explaining other ways to solder a PTH or THT component  
+More videos explaining other ways to solder a PTH or THT component  
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
-- ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3)  
+- ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3)
+<br/>
 
 ### Trimming Excess Material
-&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=g3duIofajqU)): 
+Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=g3duIofajqU)): 
 1. Use pliers to trim the leads of the push button and LEDs so the back of the board is flat and does not scratch
+<br/>
 
 ### Final step  
-&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=PfAg98puL7M)): 
+Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=PfAg98puL7M)): 
 1. Insert the CR2032 battery into the battery holder (IMPORTANT!! the positive terminal of the battery holder must touch positive side (+) of the battery)  
 2. Press the push button to verify that the flashlight works  
 
