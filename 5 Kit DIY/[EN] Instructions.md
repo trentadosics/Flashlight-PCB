@@ -74,6 +74,6 @@ Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=g3duIof
 
 ### Final step  
 Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=PfAg98puL7M)): 
-1. Insert the CR2032 battery into the battery holder (IMPORTANT!! the positive terminal of the battery holder must touch positive side (+) of the battery)  
+1. Insert the CR2032 battery into the battery holder (IMPORTANT!! The positive terminal of the battery holder must touch positive side (+) of the battery)  
 2. Press the push button to verify that the flashlight works  
 
