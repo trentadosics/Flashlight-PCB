@@ -70,7 +70,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component PTH o THT
 <br/>
 
 ### Tallar el material sobrant
-Segueix els següents passos ([vídeo tutorial](https://youtu.be/PfAg98puL7M))  
+Segueix els següents passos ([vídeo tutorial](https://www.youtube.com/watch?v=g3duIofajqU))  
 1. Talla amb unes alicates les potes del polsador i dels LEDs tal que la part del darrera de la placa quedi plana i no rasqui
 <br/>  
 
