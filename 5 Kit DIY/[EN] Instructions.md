@@ -44,7 +44,7 @@ Before starting, place the component on the PCB, except for the battery holder
 - ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
   
 ### Soldering the push button    
-Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=goNYxduaUkM&feature=youtu.be)): 
+&nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=goNYxduaUkM&feature=youtu.be)): 
 1. Place the push button on the PCB  
 2. Solder each terminal  
 
