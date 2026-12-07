@@ -20,6 +20,7 @@
 - 1 esponja de llautó o metàl·lica per netejar la punta del soldador
 - 1 alicates
 - Un espai ben ventilat o un extractor de fums (recomanat)
+- Ulleres de protecció (recomanat)
 <br/>
 
 ## Com soldar
