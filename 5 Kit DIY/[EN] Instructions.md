@@ -48,7 +48,7 @@ Before starting, place the component on the PCB, except for the battery holder
 1. Place the push button on the PCB  
 2. Solder each terminal  
 
-More videos explaining other ways to solder a PTH or THT component  
+&nbsp;&nbsp; More videos explaining other ways to solder a PTH or THT component  
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
 - ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
   
