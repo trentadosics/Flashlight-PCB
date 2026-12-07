@@ -34,14 +34,14 @@ Before starting, place the component on the PCB, except for the battery holder
 ## Step by step  
 ### Soldering the battery holder   
 &nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=tIPUYEaVPGs&feature=youtu.be)):  
-1. Solder one pad of the battery holder  
-2. Reheat the soldered pad and position the battery holder correctly   
-3. Solder the second terminal of the battery holder  
+&nbsp; 1. Solder one pad of the battery holder  
+&nbsp; 2. Reheat the soldered pad and position the battery holder correctly   
+&nbsp; 3. Solder the second terminal of the battery holder  
 
-More videos explaining other ways to solder an SMD component like the battery holder  
-- ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
-- ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
-- ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
+&nbsp;&nbsp; More videos explaining other ways to solder an SMD component like the battery holder  
+&nbsp; - ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
+&nbsp; - ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
+&nbsp; - ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
   
 ### Soldering the push button    
 Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=goNYxduaUkM&feature=youtu.be)): 
