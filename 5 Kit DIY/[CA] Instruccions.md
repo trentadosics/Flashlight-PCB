@@ -76,5 +76,5 @@ Segueix els següents passos ([vídeo tutorial](https://youtu.be/g3duIofajqU))
 
 ### Col·locar la pila
 Segueix els següents passos ([vídeo tutorial](https://youtu.be/qz5odaDBPOA))  
-1. Introdueix la pila CR2032 al portapiles (Important! El terminal positiu del portapiles ha d'estar tocant costat positiu (+) de la pila).
-2. Prem el polsador per a comprovar que la llanterna funciona.
+1. Introdueix la pila CR2032 al portapiles (Important! El terminal positiu del portapiles ha d'estar tocant el costat positiu (+) de la pila)
+2. Prem el polsador per a comprovar que la llanterna funciona
