@@ -49,7 +49,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component SMD com el por
 <br/>
 
 ### Soldadura del polsador
-Segueix el següent passos ([vídeo tutorial](https://youtu.be/goNYxduaUkM)):  
+Segueix els següents passos ([vídeo tutorial](https://youtu.be/goNYxduaUkM)):  
 1. Col·loca el polsador a la placa PCB  
 2. Solda cadascuna de les quatre potes seguint la regle del 3-3-3
 
@@ -59,7 +59,7 @@ Més vídeos on s'expliquen altres maneres de soldar un component PTH o THT
 <br/>
 
 ### Soldadura dels LED
-Segueix el següent passos ([vídeo tutorial](https://youtu.be/DKpXOq03ncQ)):  
+Segueix els següents passos ([vídeo tutorial](https://youtu.be/DKpXOq03ncQ)):  
 1. Col·loca cada LED a la placa PCB (recorda: la pota més llarga és el terminal positiu!)
 2. Solda cadascun dels terminals  
 
@@ -69,11 +69,11 @@ Més vídeos on s'expliquen altres maneres de soldar un component PTH o THT
 <br/>
 
 ### Tallar el material sobrant
-[vídeo tutorial]()  
+Segueix els següents passos ([vídeo tutorial](https://youtu.be/g3duIofajqU))  
 1. Talla amb unes alicates les potes del polsador i dels LEDs tal que la part del darrera de la placa quedi plana i no rasqui
 <br/>  
 
-### Pas final
-[vídeo tutorial]()  
+### Col·locar la pila
+Segueix els següents passos ([vídeo tutorial](https://youtu.be/qz5odaDBPOA))  
 1. Introdueix la pila CR2032 al portapiles (Important! El terminal positiu del portapiles ha d'estar tocant costat positiu (+) de la pila).
 2. Prem el polsador per a comprovar que la llanterna funciona.
