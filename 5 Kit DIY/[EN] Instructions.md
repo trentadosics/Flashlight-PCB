@@ -43,7 +43,8 @@ Before starting, place the component on the PCB, except for the battery holder
 &nbsp;&nbsp; More videos explaining other ways to solder an SMD component like the battery holder  
 - ["Tutorial básico de soldadura SMD | NIVEL 1 | LCSC" (Mundo electrónica)](https://www.youtube.com/watch?v=yil-EmlQMkg&t=2s)  
 - ["How to solder tiny SMD components" (Max Imagination)](https://www.youtube.com/watch?v=skDwEgYY1UA)  
-- ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)  
+- ["Consejos para soldar componentes SMD" (Master Manual)](https://www.youtube.com/watch?v=3uQD9BXY-4c&list=PLFAKEVrt2z7I&index=5)
+<br/>
   
 ### Soldering the push button    
 &nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=goNYxduaUkM&feature=youtu.be)): 
@@ -53,7 +54,8 @@ Before starting, place the component on the PCB, except for the battery holder
 
 &nbsp;&nbsp; More videos explaining other ways to solder a PTH or THT component  
 - ["How to solder! (beginner's guide)"](https://www.youtube.com/watch?v=3jAw41LRBxU&list=PLFAKEVrt2z7I&index=1&t=5s)  
-- ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3) 
+- ["Curso bàsico de soldadura electrónica" (Luis Carlos Galán)](https://www.youtube.com/watch?v=snM_ABjXGsw&list=PLFAKEVrt2z7I&index=3)
+<br/>
   
 ### Soldering the LEDS    
 &nbsp;&nbsp; Follow the steps below ([video tutorial](https://www.youtube.com/watch?v=DKpXOq03ncQ)): 
